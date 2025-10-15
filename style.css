@@ -1,0 +1,131 @@
+body{
+    font-family: quicksand, sans-serif;
+}
+
+.hero{
+    background-color: rosybrown;
+    min-height: 90vh;
+}
+
+.hero h1{
+    font-family: 'rubik dir', cursive;
+    letter-spacing: 2px;
+
+}
+
+.navbar-brand span{
+    font-family: 'rubik dir', cursive;
+    color: #000;
+}
+
+.nav-link{
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav-link:hover{
+    color: #e63946;
+}
+
+.sobre-marca{
+    background-color: #f8f9fa;
+}
+
+.sobre-marca h2{
+    font-family: 'rubik dir', cursive;
+    color: #111;
+}
+
+.sobre-marca p{
+    color: #333;
+    line-height: 1.7;
+}
+
+.sobre-marca img{
+    transition: transform 0.4s ease;
+}
+
+.sobre-marca img:hover{
+    transform: scale(1.05);
+}
+
+/* Productos Destacados */
+.productos {
+  background-color: #fff;
+}
+
+.productos h2 {
+  font-family: 'Rubik Dirt', cursive;
+  color: #000;
+  letter-spacing: 1px;
+}
+
+.producto-card {
+  border: none;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.producto-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.producto-card img {
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+}
+
+.producto-card .btn {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.producto-card .btn:hover {
+  background-color: #e63946;
+  color: #fff;
+}
+
+
+.galeria {
+  background-color: #f8f9fa;
+}
+
+.galeria h2 {
+  font-family: 'Rubik Dirt', cursive;
+  color: #000;
+}
+
+.galeria-item {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.galeria-item img {
+  transition: transform 0.5s ease;
+}
+
+.galeria-item:hover img {
+  transform: scale(1.1);
+}
+
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  opacity: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.4s ease;
+  border-radius: 1rem;
+}
+
+.galeria-item:hover .overlay {
+  opacity: 1;
+}
+
